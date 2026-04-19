@@ -23,6 +23,7 @@ build/
 # IDE-specific settings
 .vscode/
 .idea/
+.iml
 
 # OS-specific files
 .DS_Store
